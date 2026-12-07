@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.py[cod]
+invalid_test.jpg
+mudranet_app_backup.py
+mudranet_app_before_html_fix.py
+.venv/
+venv/
+.env
